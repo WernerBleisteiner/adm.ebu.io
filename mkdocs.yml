@@ -113,6 +113,10 @@ nav:
         - Step 2 - ADM2Legacy: 'tech/ADM2Legacy.md'
         - Step 3 - ADM4NGA: 'tech/ADM2NGA.md'
         - ADM Studio: 'tech/ADM_studio.md'
+  - ADM Interoperability Phases:
+        - Introduction: 'tech/interop-phases-intro.md'
+        - ADM PP TECH 3393: 'tech/ADM-interop-phases-PP-Tech3393.md'
+        - ADM EMI BS.2168: 'tech/ADM-interop-phases-EMI-BS2168-0.md'
   - ADM Implementers Group:
         - About ADM-IG: 'admig/admig.md'
         - Workplan:
